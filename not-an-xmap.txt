@@ -2,6 +2,8 @@ Follows Pret/PokePlatinum naming conventions
 
 ARM9
 
+0201277C  00000016  IsNight  0x1277C
+
 020250C4  00000064  BerryPatches_Init  0x250C4
 02025128  0000005C  BerryGrowthData_Init  0x25128
 020251B0  0000002C  CalcMinutesRemainingInStage  0x251B0
@@ -43,6 +45,8 @@ ARM9
 020690CC  00000008  Pokemon_GetForm  0x690CC
 020690D4  00000010  BoxPokemon_GetForm  0x690D4
 020690E4  00000004  Pokemon_GetBoxPokemon  0x690E4
+020690E8  00000080  Pokemon_ShouldLevelUp  0x690E8
+02069168  000003F0  Pokemon_GetEvolutionTargetSpecies  0x69168
 
 02069F9C  00000014  Pokemon_LoadLevelUpMovesOf  0x69F9C
 
