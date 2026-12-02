@@ -79,7 +79,7 @@ Overlay 5 - Encounters
 021FC9AC  0000000C  sRodTypeHookTimingWindow  0x254CC
 
 
-Overlay 6 - Encounters, Shop Menu
+Overlay 6 - Encounters, Shop Menus
 022396A0
 0223BD14  0000015C  WildEncounters_TryFishingEncounter  0x2674
 
@@ -111,7 +111,9 @@ Overlay 6 - Encounters, Shop Menu
 
 0223EB2C  00000064  Shop_PrintExit  0x548C
 
-0224C24C  00000030  Repel_UpdateSteps  0x00012BAC
+0224C24C  00000030  Repel_UpdateSteps  0x12BAC
+
+02252080  00000108  sAccessoryShop_ItemLists  0x189E0
 
 
 Overlay 11 - Battle Logic
