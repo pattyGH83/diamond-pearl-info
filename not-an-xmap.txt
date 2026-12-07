@@ -16,6 +16,7 @@ ARM9
 
 02025D48  00000024  Underground_ConvertTreasureToBagItem  0x25D48
 
+02028A20  000000B4  Journal_CheckOpenOnContinue  0x28A20
 
 02047FD0  0000009C  CalcTerrain  0x47FD0
 
