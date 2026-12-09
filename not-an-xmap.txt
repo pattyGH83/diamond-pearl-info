@@ -116,7 +116,7 @@ Overlay 6 - Encounters, Shop Menus
 
 0223EB2C  00000064  Shop_PrintExit  0x548C
 
-022442C4  00000028  Shop_GetItemBPPrice  0xAC24
+022442C4  00000028  ?  0xAC24  (Initially assumed to be Shop_GetItemBPPrice, but the reference address pointer is 0x1763A, which is not Battle Park items)
 
 0224C24C  00000030  Repel_UpdateSteps  0x12BAC
 
