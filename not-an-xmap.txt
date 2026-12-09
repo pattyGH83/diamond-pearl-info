@@ -18,6 +18,8 @@ ARM9
 
 02028A20  000000B4  Journal_CheckOpenOnContinue  0x28A20
 
+02042A98  00000074  ScrCmd_GetExchangeServiceCornerItemAndCost  0x42A98
+
 02047FD0  0000009C  CalcTerrain  0x47FD0
 
 0205EC84  00000008  SetFlag  0x5EC84
@@ -57,6 +59,8 @@ ARM9
 
 020EBC80  0000020C  _s32_div_f  0xEBC80
 020EBE8C  length    _u32_div_f  0xEBE8C
+
+020F433E  000000A4  BattleParkPrizeList  0xF433E
 
 02105C74  00000062  sMiningItems  0x105C74
 
@@ -111,6 +115,8 @@ Overlay 6 - Encounters, Shop Menus
 0223DE34  0000009C  Shop_MenuPrintCallback  0x4794
 
 0223EB2C  00000064  Shop_PrintExit  0x548C
+
+022442C4  00000028  Shop_GetItemBPPrice  0xAC24
 
 0224C24C  00000030  Repel_UpdateSteps  0x12BAC
 
